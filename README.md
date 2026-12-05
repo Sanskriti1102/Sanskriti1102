@@ -23,6 +23,12 @@
 
 </div>
 
+## 🌐 Personal Portfolio
+
+Explore my work, projects and professional journey:
+
+[Visit My Portfolio](https://sanskriti1102.github.io/sanskriti.kadam/)
+
 ## 👑 About Me
 
 **Sanskriti Kadam** — Graduate Engineer Trainee @ Hitachi Systems India Pvt. Ltd. · Data Analytics & Business Intelligence · Content Creator · Community Builder.
